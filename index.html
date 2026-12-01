@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Lotto 6/45 Winning Proof & VIP Numbers Archive</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #d4af37;
+            --success-color: #10b981;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: #334155;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1e293b);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            border-bottom: 4px solid var(--accent-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: #f8fafc;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        /* VIP Payment Box */
+        .vip-box {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border: 2px solid var(--accent-color);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .vip-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .vip-info h2 {
+            margin-top: 0;
+            color: var(--accent-color);
+            font-size: 1.5rem;
+        }
+
+        .price-tag {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #38bdf8;
+            margin: 10px 0;
+        }
+
+        .bank-details {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .bank-details p {
+            margin: 6px 0;
+            font-size: 0.95rem;
+        }
+
+        .copy-btn {
+            background-color: var(--accent-color);
+            color: #0f172a;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: 0.2s;
+        }
+
+        .copy-btn:hover {
+            background-color: #e6c547;
+        }
+
+        /* Support Box / Messenger Profile */
+        .support-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            margin: 0 auto;
+        }
+
+        .support-card img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        .support-card h3 {
+            margin: 5px 0 2px 0;
+            color: var(--primary-color);
+        }
+
+        .support-card p {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .messenger-btn {
+            display: inline-block;
+            background-color: #0084ff;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+
+        .messenger-btn:hover {
+            background-color: #006dd6;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            background-color: #f1f5f9;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .card-body {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card-body h3 {
+            margin: 0 0 4px 0;
+            font-size: 1rem;
+            color: var(--primary-color);
+        }
+
+        .badge-ticket {
+            display: inline-block;
+            background-color: #10b981;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .badge-latest {
+            display: inline-block;
+            background-color: #ef4444;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--primary-color);
+            color: white;
+            margin-top: 50px;
+            font-size: 0.85rem;
+            border-top: 3px solid var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Official Lotto 6/45 Winning Proof Archive</h1>
+        <p>Guaranteed Transparency, Verified Results, and Expert Winning Numbers</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- VIP Membership & Payment Section -->
+        <div class="vip-box">
+            <div class="vip-info">
+                <h2>🎟️ Register for VIP Membership</h2>
+                <p>Register now to get the official winning numbers for the upcoming draw. Complete your registration fee below and secure your winning success!</p>
+                <div class="price-tag">150,000 KRW</div>
+                
+                <div class="bank-details">
+                    <p><strong>Bank Name:</strong> IBK Industrial Bank of Korea (IBK기업은행)</p>
+                    <p><strong>Account Holder:</strong> PHAI RATHA</p>
+                    <p><strong>Account No:</strong> <span id="accNum">357-092727-01-011</span></p>
+                    <button class="copy-btn" id="copyBtn" onclick="copyAccount()">📋 Copy Account Number</button>
+                </div>
+            </div>
+
+            <!-- Support / Messenger Profile -->
+            <div class="support-card">
+                <img src="FB_IMG_1793422196621.jpg" alt="Dita Can Profile">
+                <h3>Dita Can</h3>
+                <p>Send your payment receipt / proof here for verification & instant number delivery.</p>
+                <a href="https://www.facebook.com/share/19GdCZXSt6/" target="_blank" rel="noopener noreferrer" class="messenger-btn">💬 Send Proof to Messenger</a>
+            </div>
+        </div>
+
+        <!-- Gallery Section -->
+        <div class="section-title">🎫 Verified Winning Tickets Archive</div>
+        
+        <div class="gallery-grid">
+            
+            <!-- 0. TIKET TERBARU (1000389677.jpeg - Draw 1252) -->
+            <div class="gallery-card">
+                <img src="1000389677.jpeg" alt="Lotto 6/45 Draw 1252 Ticket">
+                <div class="card-body">
+                    <span class="badge-latest">NEW! Draw No. 1252 (2026/11/28)</span>
+                    <h3>Lotto 6/45 Official Proof</h3>
+                </div>
+            </div>
+
+            <!-- 1. TIKET KEMENANGAN SEBELUMNYA (Draw 1252) -->
+            <div class="gallery-card">
+                <img src="1000389641.jpg" alt="Lotto 6/45 Draw 1252 Ticket" loading="lazy">
+                <div class="card-body">
+                    <span class="badge-latest">NEW! Draw No. 1252 (2026/11/28)</span>
+                    <h3>Lotto 6/45 Official Proof</h3>
+                </div>
+            </div>
+
+            <!-- 2. TIKET SEBELUMNYA (Draw 1249) -->
+            <div class="gallery-card">
+                <img src="1000379539.jpg" alt="Lotto 6/45 Draw 1249 Ticket" loading="lazy">
+                <div class="card-body">
+                    <span class="badge-ticket">Draw No. 1249 (2026/11/07)</span>
+                    <h3>Lotto 6/45 Official Proof</h3>
+                </div>
+            </div>
+
+            <!-- 3. TIKET SEBELUMNYA (Draw 1248) -->
+            <div class="gallery-card">
+                <img src="1000375008.jpg" alt="Lotto 6/45 Draw 1248 Ticket" loading="lazy">
+                <div class="card-body">
+                    <span class="badge-ticket">Draw No. 1248 (2026/10/31)</span>
+                    <h3>Lotto 6/45 Official Proof</h3>
+                </div>
+            </div>
+
+            <!-- 4. SEMUA ARSIP TIKET LAMA -->
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420790523.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420796241.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420801694.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420810158.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420814848.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420819135.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420823359.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420827369.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420831503.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420836107.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420840193.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420845257.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420848820.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420852916.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420858141.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420862935.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420868520.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420872432.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420876766.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420882280.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420886765.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420891578.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420896029.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420900496.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420904570.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420908560.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420913275.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420918140.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420922154.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420931070.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420935190.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420940629.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420945047.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420951947.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420960236.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420967236.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420971741.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420976851.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420981708.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420986355.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420991618.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793420997207.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421001345.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421005987.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421010556.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421014945.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421019323.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421023867.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+            <div class="gallery-card">
+                <img src="FB_IMG_1793421028673.jpg" alt="Lotto 6/45 Ticket" loading="lazy">
+                <div class="card-body"><span class="badge-ticket">100% Verified Ticket</span><h3>Lotto 6/45 Official Proof</h3></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Lotto 6/45 Verification Service. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function copyAccount() {
+            const accText = document.getElementById("accNum").innerText;
+            const btn = document.getElementById("copyBtn");
+            navigator.clipboard.writeText(accText).then(() => {
+                const originalText = btn.innerText;
+                btn.innerText = "✅ Copied!";
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                }, 1500);
+            }).catch(err => {
+                console.error("Failed to copy text: ", err);
+            });
+        }
+    </script>
+
+</body>
+</html>
